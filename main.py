@@ -4,6 +4,12 @@ The call is an event, not a mood. An agent borrows against Bitcoin it
 cannot spend, defaults, and the argument afterwards is about whether a
 debt survives a model version. By the end of 2027 that is either in the
 news or it is not, so the line can be checked.
+
+Revision note: the line was kept verbatim because its three beats --
+borrow, default, dispute -- each name a concrete actor and consequence.
+"Cannot spend" is the hinge: collateral without control is what turns a
+routine loan into a question about who, if anyone, still owes the money
+once the model that signed for it has been replaced.
 """
 
 import os
